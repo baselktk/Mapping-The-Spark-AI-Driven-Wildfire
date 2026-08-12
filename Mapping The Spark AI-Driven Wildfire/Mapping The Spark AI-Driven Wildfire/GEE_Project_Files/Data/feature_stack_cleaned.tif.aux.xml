@@ -1,0 +1,56 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Description>elevation</Description>
+    <Metadata>
+      <MDI key="STATISTICS_MINIMUM">255</MDI>
+      <MDI key="STATISTICS_MAXIMUM">255</MDI>
+      <MDI key="STATISTICS_MEAN">255</MDI>
+      <MDI key="STATISTICS_STDDEV">0</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">99.75</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="2">
+    <Description>slope</Description>
+    <Metadata>
+      <MDI key="STATISTICS_MINIMUM">1</MDI>
+      <MDI key="STATISTICS_MAXIMUM">66</MDI>
+      <MDI key="STATISTICS_MEAN">16.411321988255</MDI>
+      <MDI key="STATISTICS_STDDEV">9.4325761545215</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">98.52</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="3">
+    <Description>aspect</Description>
+    <Metadata>
+      <MDI key="STATISTICS_MINIMUM">1</MDI>
+      <MDI key="STATISTICS_MAXIMUM">255</MDI>
+      <MDI key="STATISTICS_MEAN">167.51950511199</MDI>
+      <MDI key="STATISTICS_STDDEV">85.120698265046</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">96.37</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="4">
+    <Description>hillshade</Description>
+  </PAMRasterBand>
+  <PAMRasterBand band="5">
+    <Description>ndvi</Description>
+  </PAMRasterBand>
+  <PAMRasterBand band="6">
+    <Description>landcover</Description>
+  </PAMRasterBand>
+  <PAMRasterBand band="7">
+    <Description>lst</Description>
+  </PAMRasterBand>
+  <PAMRasterBand band="8">
+    <Description>snow_albedo</Description>
+  </PAMRasterBand>
+  <PAMRasterBand band="9">
+    <Description>precipitation</Description>
+  </PAMRasterBand>
+  <PAMRasterBand band="10">
+    <Description>drought_index</Description>
+  </PAMRasterBand>
+  <PAMRasterBand band="11">
+    <Description>soil_moisture</Description>
+  </PAMRasterBand>
+</PAMDataset>
